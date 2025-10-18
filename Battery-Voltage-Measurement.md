@@ -1,3 +1,5 @@
+Simplified circuit diagram:
+
 ```
  V1          
  USB O------->|----.         .-----------.
