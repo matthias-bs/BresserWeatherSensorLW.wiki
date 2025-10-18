@@ -10,6 +10,11 @@ Therefore it is advisable to stack the PowerFeather on top for preserving access
 
 Remember to add headers for the solar power input pins VDC and GND ([Power Input](https://docs.powerfeather.dev/#power-input)).
 
+## Eco Mode / Battery Protection
+
+When using BresserWeatherSensorLW with a PowerFeather, the SOC determines switching between eco and normal mode (sleep interval; `soc_eco_enter` / `soc_eco_exit`).
+I.e. the battery voltage thresholds (`voltage_eco_enter` / `voltage_eco_enter`) used with other boards are ignored.
+
 ## Battery Temperature Measurement
 
 A thermistor can be connected between TS and GND ([Special Function](https://docs.powerfeather.dev/#special-function)).
