@@ -12,8 +12,8 @@ Remember to add headers for the solar power input pins VDC and GND ([Power Input
 
 ## Eco Mode / Battery Protection
 
-When using BresserWeatherSensorLW with a PowerFeather, the SOC determines switching between eco and normal mode (sleep interval; `soc_eco_enter` / `soc_eco_exit`).
-I.e. the battery voltage thresholds (`voltage_eco_enter` / `voltage_eco_enter`) used with other boards are ignored.
+When using BresserWeatherSensorLW with a PowerFeather, the SOC determines switching between eco and normal mode (sleep interval; `soc_eco_enter` / `soc_eco_exit`) and for switching off for battery protection (`soc_critical`).
+I.e. the battery voltage thresholds (`voltage_eco_enter` / `voltage_eco_enter` / `voltage_critical`) used with other boards are ignored.
 
 ## Battery Temperature Measurement
 
