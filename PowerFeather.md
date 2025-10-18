@@ -15,6 +15,10 @@ Remember to add headers for the solar power input pins VDC and GND ([Power Input
 When using BresserWeatherSensorLW with a PowerFeather, the SOC determines switching between eco and normal mode (sleep interval; `soc_eco_enter` / `soc_eco_exit`) and for switching off for battery protection (`soc_critical`).
 I.e. the battery voltage thresholds (`voltage_eco_enter` / `voltage_eco_enter` / `voltage_critical`) used with other boards are ignored.
 
+## Charging Current
+
+Set the maximum charging current for your battery. The default value is very low for safety.
+
 ## Battery Temperature Measurement
 
 A thermistor can be connected between TS and GND ([Special Function](https://docs.powerfeather.dev/#special-function)).
