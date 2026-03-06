@@ -20,4 +20,5 @@ The following are common GPS module configurations:
 2. 5V power supply and 3.3V I/O levels (internal voltage regulator)
 3. 5V power supply and 5V I/O levels (LEVEL SHIFTER REQUIRED!)
 
+
 # Power Management
