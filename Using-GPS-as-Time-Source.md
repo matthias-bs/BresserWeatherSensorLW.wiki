@@ -40,10 +40,8 @@ Denpending on the GPS receiver chip/module, the following options exist:
 
 # Arduino GPS Libraries
 
-* [TinyGPSPlus](https://github.com/mikalhart/TinyGPSPlus) &ndash;\
-  Used by BresserWeatherSensorLW.
-* [Adafruit_GPS](https://github.com/adafruit/Adafruit_GPS) &ndash;\
-  Targeted to Adafruit's own modules, but probably also useful for other hardware.
+* [TinyGPSPlus](https://github.com/mikalhart/TinyGPSPlus) &ndash; Used by BresserWeatherSensorLW.
+* [Adafruit_GPS](https://github.com/adafruit/Adafruit_GPS) &ndash; Targeted to Adafruit's own modules, but probably also useful for other hardware.
 
 # GPS Module Selection Guide
 
