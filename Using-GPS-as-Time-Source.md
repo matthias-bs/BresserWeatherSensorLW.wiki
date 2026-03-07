@@ -22,7 +22,6 @@ The following are common GPS module configurations:
 2. 5V power supply and 3.3V I/O levels (internal voltage regulator)
 3. 5V power supply and 5V I/O levels (LEVEL SHIFTER REQUIRED!)
 
-
 # Power Management
 
 A modern GPS module still has a much higher power consumption than an RTC module. For battery/solar powered applications, it makes sense to enable GPS only for synchronizing the MCU's internal RTC.
@@ -31,3 +30,7 @@ Denpending on the GPS receiver chip/module, the following options exist:
 1. A dedicated enable input
 2. A (proprietary) serial interface command for power down/ wake up
 3. Controlling the module's power supply with an external load switch
+
+Ad 1. Rarely available with low budget modules
+Ad 2. Rarely available, often poorly documented, sometimes poorly implemented (e.g. power down works/wake up required power cycling)
+Ad 3. Generally usable
