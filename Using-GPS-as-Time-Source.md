@@ -26,7 +26,7 @@ The following are common GPS module configurations:
 
 A modern GPS module still has a much higher power consumption than an RTC module. For battery/solar powered applications, it makes sense to enable GPS only for synchronizing the MCU's internal RTC.
 
-Denpending on the GPS receiver chip/module, the following options exist:
+Depending on the GPS receiver chip/module, the following options exist:
 1. Dedicated enable input &ndash;\
    Rarely available with low budget modules.
    
