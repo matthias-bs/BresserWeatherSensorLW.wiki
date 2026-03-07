@@ -8,7 +8,7 @@ BresserWeatherSensorLW's [README &ndash; Real-Time Clock (RTC)](https://github.c
 
 Potential reasons for using a GPS as time source:
 * Time is set automatically
-* Timezone is set automatically
+* Timezone could be set automatically
 * High accuracy (no unknown latency as in case of LoRaWAN network time)
 
 # Interfacing
