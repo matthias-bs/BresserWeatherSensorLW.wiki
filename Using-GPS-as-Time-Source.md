@@ -45,5 +45,15 @@ Denpending on the GPS receiver chip/module, the following options exist:
 * [Adafruit_GPS](https://github.com/adafruit/Adafruit_GPS) &ndash;\
   Targeted to Adafruit's own modules, but probably also useful for other hardware.
 
+# GPS Module Selection Guide
+
+* Size
+* Mechanical integration &ndash; mounting & antenna
+* Supply voltage
+* Energy consumption &ndash; operating current and time-to-fix
+* Supported satellite systems &ndash; many supported systems increase the chance of a fix/reduce the time-to-fix in averse receiving conditions (e.g. indoors)
+* Sensitivity & number of channels
+* Power management features (see [Power Management](#power-management))
+* Price
 
 
