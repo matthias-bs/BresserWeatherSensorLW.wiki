@@ -6,8 +6,10 @@ BresserWeatherSensorLW's [README &ndash; Real-Time Clock (RTC)](https://github.c
 * LoRaWAN Downlink Command
 * Separate RTC with backup battery
 
-When to use a GPS as time source:
-* 
+Potential reasons for using a GPS as time source:
+* Time is set automatically
+* Timezone is set automatically
+* High accuracy (no unknown latency as in case of LoRaWAN network time)
 
 # Interfacing
 
