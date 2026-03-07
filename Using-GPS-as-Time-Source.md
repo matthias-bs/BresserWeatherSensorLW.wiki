@@ -27,10 +27,23 @@ The following are common GPS module configurations:
 A modern GPS module still has a much higher power consumption than an RTC module. For battery/solar powered applications, it makes sense to enable GPS only for synchronizing the MCU's internal RTC.
 
 Denpending on the GPS receiver chip/module, the following options exist:
-1. A dedicated enable input
-2. A (proprietary) serial interface command for power down/ wake up
-3. Controlling the module's power supply with an external load switch
+1. Dedicated enable input &ndash;\
+   Rarely available with low budget modules.
+   
+2. (Proprietary) serial interface command for power down/wake up &ndash;\
+   Rarely available, often poorly documented, sometimes poorly implemented\
+   (e.g. power down works/wake up required power cycling).
 
-Ad 1. Rarely available with low budget modules
-Ad 2. Rarely available, often poorly documented, sometimes poorly implemented (e.g. power down works/wake up required power cycling)
-Ad 3. Generally usable
+3. Controlling the module's power supply with an external load switch &ndash;\
+   Universal solution, but extra hardware required.\
+   Implemented in BresserWeatherSensorLW.
+
+# Arduino GPS Libraries
+
+* [TinyGPSPlus](https://github.com/mikalhart/TinyGPSPlus) &ndash;\
+  Used by BresserWeatherSensorLW.
+* [Adafruit_GPS](https://github.com/adafruit/Adafruit_GPS) &ndash;\
+  Targeted to Adafruit's own modules, but probably also useful for other hardware.
+
+
+
