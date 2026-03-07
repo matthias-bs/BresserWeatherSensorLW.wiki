@@ -59,6 +59,8 @@ Depending on the GPS receiver chip/module, the following options exist:
 │                 │                                │                │
 └─────────────────┘                                └────────────────┘
 ```
+(drawn with [asciiflow](https://github.com/lewish/asciiflow))
+
 # Arduino GPS Libraries
 
 * [TinyGPSPlus](https://github.com/mikalhart/TinyGPSPlus) &ndash; Used by BresserWeatherSensorLW.
