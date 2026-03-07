@@ -35,8 +35,7 @@ Depending on the GPS receiver chip/module, the following options exist:
    (e.g. power down works/wake up requires power cycling).
 
 3. Controlling the module's power supply with an external load switch &ndash;\
-   Universal solution, but extra hardware required.\
-   Implemented in BresserWeatherSensorLW.
+   Universal solution, but extra hardware required &ndash; applied in BresserWeatherSensorLW.
 
 # Arduino GPS Libraries
 
