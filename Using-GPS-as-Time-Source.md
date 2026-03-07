@@ -37,7 +37,28 @@ Depending on the GPS receiver chip/module, the following options exist:
 3. Controlling the module's power supply with an external load switch &ndash;\
    Universal solution, but extra hardware required &ndash; applied in BresserWeatherSensorLW.
 
-
+```
+ ESP32                          Load Switch                          
+┌─────────────────┐             ┌────────┐                           
+│                 │             │Vin Vout├────┐                      
+│                 │             │        │    │                      
+│                 │             │        │    │     GPS Module       
+│            GPIO ├────────────►│Enable  │    │    ┌────────────────┐
+│                 │             │        │    │    │                │
+│                 │           ┌─┤GND     │    └───►│VCC             │
+│                 │           │ └────────┘         │                │
+│                 │           │                    │                │
+│             RX  │◄──────────┼────────────────────┤TX              │
+│                 │           │                    │                │
+│                 │           │                    │RX              │
+│                 │           │                    │                │
+│                 │           │                    │                │
+│                 │           │                    │                │
+│                 │           │                    │                │
+│             GND ├───────────┴────────────────────┤GND             │
+│                 │                                │                │
+└─────────────────┘                                └────────────────┘
+```
 # Arduino GPS Libraries
 
 * [TinyGPSPlus](https://github.com/mikalhart/TinyGPSPlus) &ndash; Used by BresserWeatherSensorLW.
