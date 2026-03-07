@@ -32,7 +32,7 @@ Depending on the GPS receiver chip/module, the following options exist:
    
 2. (Proprietary) serial interface command for power down/wake up &ndash;\
    Rarely available, often poorly documented, sometimes poorly implemented\
-   (e.g. power down works/wake up required power cycling).
+   (e.g. power down works/wake up requires power cycling).
 
 3. Controlling the module's power supply with an external load switch &ndash;\
    Universal solution, but extra hardware required.\
