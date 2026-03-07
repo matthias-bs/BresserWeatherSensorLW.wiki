@@ -53,4 +53,4 @@ Depending on the GPS receiver chip/module, the following options exist:
 * Power management features (see [Power Management](#power-management))
 * Price
 
-
+My current choice: [M5Stack Unit GPS v1.1](https://docs.m5stack.com/en/unit/Unit-GPS%20v1.1)
